@@ -126,8 +126,8 @@
   <script>
     // ---- settings -------------------------------------------------------
     var APP_ID = "6499521385";
-    var OFFER_CODE = "";       // App Store custom offer code for book readers ("" hides the offer)
-    var PROVIDER_TOKEN = "";   // App Store Connect campaign provider token (pt), "" = no campaign tracking
+    var OFFER_CODE = "GRAPHICBIBLE";       // App Store custom offer code for book readers ("" hides the offer)
+    var PROVIDER_TOKEN = "126285425";   // App Store Connect campaign provider token (pt), "" = no campaign tracking
     // ---------------------------------------------------------------------
 
     // book slug -> title (from kdp/*/book.json; regenerate when books are added)
@@ -148,7 +148,7 @@
     }
     document.getElementById("yr").textContent = new Date().getFullYear();
 
-    var ct = ("book-" + (slug || "unknown")).slice(0, 40);
+    var ct = ("b-" + (slug || "unknown")).slice(0, 30);   // App Analytics campaign names: 30 characters
     var store = "https://apps.apple.com/app/apple-store/id" + APP_ID + "?" +
       (PROVIDER_TOKEN ? "pt=" + encodeURIComponent(PROVIDER_TOKEN) + "&" : "") +
       "ct=" + encodeURIComponent(ct) + "&mt=8";
