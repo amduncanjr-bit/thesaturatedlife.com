@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Bible stories, free to read | Saturated Life Graphic Bible</title>
+  <meta name="description" content="The Bible from Genesis to Revelation as full-color illustrated stories. Read the first chapter of every story free, and Daniel in the Lions&#x27; Den in full." />
+  <link rel="canonical" href="https://thesaturatedlife.com/story/" />
+  <meta name="theme-color" content="#0A0A0C" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="apple-itunes-app" content="app-id=6499521385" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Saturated Life" />
+  <meta property="og:title" content="Bible stories, free to read" />
+  <meta property="og:description" content="The Bible from Genesis to Revelation as full-color illustrated stories. Read the first chapter of every story free, and Daniel in the Lions&#x27; Den in full." />
+  <meta property="og:url" content="https://thesaturatedlife.com/story/" />
+  <meta property="og:image" content="https://thesaturatedlife.com/story/img/og_daniel-in-the-lions-den.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --canvas: #0A0A0C; --surface: #121216; --surface-2: #17171C; --border: #24262B;
+      --ink-hi: #F5F6F8; --ink-body: #DDE0E5; --ink-2: #B6BBC4; --ink-mute: #8B919C;
+      --amber: #FFC01E;
+      --spectrum: linear-gradient(90deg, #FF2D78 0%, #F0323C 26%, #FF6B1A 52%, #FFC01E 76%, #A4E019 100%);
+      --chrome: linear-gradient(160deg, #FCFDFE 0%, #E8EAED 20%, #B6BBC1 50%, #8D9298 70%, #D9DDE1 100%);
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; background: var(--canvas); color: var(--ink-body); }
+    body { font: 400 17px/1.55 Figtree, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; -webkit-font-smoothing: antialiased; }
+    a { color: inherit; }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 28px 22px 48px; }
+    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink-hi); font-weight: 600; letter-spacing: .02em; }
+    .brand img { width: 32px; height: 32px; border-radius: 8px; }
+    .hair { height: 2px; background: var(--spectrum); border-radius: 2px; margin: 22px 0 30px; opacity: .8; }
+    h1 { font: 700 44px/1.08 "Playfair Display", Georgia, serif; color: var(--ink-hi); margin: 0 0 10px; }
+    h1 em { font-style: italic; background: var(--spectrum); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    h2 { font: 600 24px/1.2 "Playfair Display", Georgia, serif; color: var(--ink-hi); margin: 0 0 10px; }
+    h3 { font: 600 19px/1.25 "Playfair Display", Georgia, serif; color: var(--ink-hi); margin: 34px 0 6px; }
+    p { margin: 0 0 12px; }
+    .lede { font-size: 19px; color: var(--ink-body); }
+    .muted { color: var(--ink-mute); font-size: 14px; }
+    .kicker, .tag { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--amber); margin-bottom: 8px; }
+    .ref { color: var(--ink-2); font-size: 17px; margin: 0 0 18px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 22px; margin: 26px 0; }
+    .offer { position: relative; overflow: hidden; }
+    .offer::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 3px; background: var(--spectrum); }
+    .btn { display: block; width: 100%; text-align: center; text-decoration: none; font-weight: 700; font-size: 17px; padding: 16px 18px; border-radius: 14px; margin: 14px 0 0; }
+    .btn-primary { background: var(--chrome); color: #0A0A0C; box-shadow: inset 0 1px 0 rgba(255,255,255,.85), inset 0 -1px 0 rgba(0,0,0,.28); }
+    .btn-ghost { border: 1px solid var(--border); color: var(--ink-hi); background: var(--surface-2); }
+    .code { display: inline-block; font: 700 18px/1 ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .12em; color: var(--ink-hi); background: var(--surface-2); border: 1px dashed #35383F; border-radius: 8px; padding: 8px 12px; margin: 4px 0; }
+    ul { padding-left: 20px; margin: 8px 0 0; }
+    li { margin: 4px 0; }
+    .page { display: block; width: 100%; height: auto; border-radius: 10px; margin: 0 0 14px; background: var(--surface); }
+    .film { display: block; width: 100%; border-radius: 14px; background: #000; margin: 8px 0 0; }
+    .wall { position: relative; border-radius: 12px; overflow: hidden; margin: 0 0 6px; max-height: 420px; }
+    .wall img { display: block; width: 100%; height: auto; filter: blur(16px) brightness(.5); transform: scale(1.1); }
+    .wall .over { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 24px; }
+    .wall .over h2 { margin: 6px 0 4px; }
+    .chapters { list-style: none; padding: 0; margin: 6px 0 0; }
+    .chapters li { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; padding: 11px 0; border-top: 1px solid var(--border); margin: 0; }
+    .chapters li:first-child { border-top: 0; }
+    .chapters b { color: var(--ink-hi); font-weight: 600; }
+    .chapters .muted { display: block; margin-top: 2px; }
+    .ch { margin: 34px 0 12px; }
+    .ch h3 { margin: 0 0 4px; }
+    .ch .kicker { margin-bottom: 4px; }
+    .pill { text-decoration: none; flex: none; font-size: 12px; font-weight: 700; letter-spacing: .04em; padding: 4px 10px; border-radius: 99px; border: 1px solid var(--border); color: var(--ink-2); white-space: nowrap; }
+    .pill.free { color: #0A0A0C; background: #A4E019; border-color: #A4E019; }
+    .next { display: flex; gap: 16px; align-items: center; text-decoration: none; }
+    .next img { width: 84px; height: auto; border-radius: 8px; border: 1px solid var(--border); }
+    .next b { display: block; color: var(--ink-hi); font: 600 21px/1.2 "Playfair Display", Georgia, serif; }
+    .books { width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--border); display: block; margin: 8px 0 12px; }
+    .shelf { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 18px 14px; margin: 14px 0 0; }
+    .tile { text-decoration: none; color: var(--ink-hi); display: block; }
+    .tile img { display: block; width: 100%; height: auto; border-radius: 9px; border: 1px solid var(--border); background: var(--surface); }
+    .tile b { display: block; font-weight: 600; font-size: 15px; line-height: 1.3; margin-top: 8px; }
+    .tile small { display: block; color: var(--ink-mute); font-size: 13px; }
+    .tile .pill { display: inline-block; margin-top: 6px; }
+    footer { margin-top: 36px; color: var(--ink-mute); font-size: 13px; }
+    footer a { color: var(--ink-2); }
+    [hidden] { display: none !important; }
+    @media (max-width: 420px) { h1 { font-size: 38px; } .wrap { padding-left: 14px; padding-right: 14px; } }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <a class="brand" href="/"><img src="/favicon.png" alt="" />Saturated Life</a>
+    <div class="hair"></div>
+    <h1>Bible stories, <em>free to read.</em></h1>
+    <p class="lede">The Saturated Life Graphic Bible tells the Bible from Genesis to Revelation as full-color illustrated stories. Read the first chapter of every story here, free, and all of Daniel in the Lions' Den.</p>
+
+    <h3>Volume 1 &middot; Beginnings</h3>
+    <p class="muted">Genesis and Job</p>
+    <div class="shelf">
+      <a class="tile" href="/story/in-the-beginning/"><img src="/story/img/thumb_in-the-beginning.webp" width="300" height="452" alt="" loading="lazy" /><b>In the Beginning</b><small>Genesis 1–3</small></a>
+      <a class="tile" href="/story/cain-noah-babel/"><img src="/story/img/thumb_cain-noah-babel.webp" width="300" height="452" alt="" loading="lazy" /><b>Cain, Noah and Babel</b><small>Genesis 4–11</small></a>
+      <a class="tile" href="/story/job/"><img src="/story/img/thumb_job.webp" width="300" height="452" alt="" loading="lazy" /><b>Job</b><small>Job 1–42</small></a>
+      <a class="tile" href="/story/abraham/"><img src="/story/img/thumb_abraham.webp" width="300" height="452" alt="" loading="lazy" /><b>Abraham</b><small>Genesis 11–22</small></a>
+      <a class="tile" href="/story/isaac-and-jacob/"><img src="/story/img/thumb_isaac-and-jacob.webp" width="300" height="452" alt="" loading="lazy" /><b>Isaac and Jacob</b><small>Genesis 23–35</small></a>
+      <a class="tile" href="/story/joseph/"><img src="/story/img/thumb_joseph.webp" width="300" height="452" alt="" loading="lazy" /><b>Joseph</b><small>Genesis 37–50</small></a>
+    </div>
+
+    <h3>Volume 2 &middot; The Promised Land</h3>
+    <p class="muted">Exodus to Samuel</p>
+    <div class="shelf">
+      <a class="tile" href="/story/moses-and-the-plagues/"><img src="/story/img/thumb_moses-and-the-plagues.webp" width="300" height="452" alt="" loading="lazy" /><b>Moses and the Plagues</b><small>Exodus 1–12</small></a>
+      <a class="tile" href="/story/the-red-sea-and-sinai/"><img src="/story/img/thumb_the-red-sea-and-sinai.webp" width="300" height="452" alt="" loading="lazy" /><b>The Red Sea and Mount Sinai</b><small>Exodus 13–40</small></a>
+      <a class="tile" href="/story/forty-years-in-the-wilderness/"><img src="/story/img/thumb_forty-years-in-the-wilderness.webp" width="300" height="452" alt="" loading="lazy" /><b>Forty Years in the Wilderness</b><small>Numbers and Deuteronomy</small></a>
+      <a class="tile" href="/story/joshua/"><img src="/story/img/thumb_joshua.webp" width="300" height="452" alt="" loading="lazy" /><b>Joshua</b><small>Joshua 1–24</small></a>
+      <a class="tile" href="/story/deborah-and-the-judges/"><img src="/story/img/thumb_deborah-and-the-judges.webp" width="300" height="452" alt="" loading="lazy" /><b>Deborah and the Judges</b><small>Judges 2–5</small></a>
+      <a class="tile" href="/story/gideon/"><img src="/story/img/thumb_gideon.webp" width="300" height="452" alt="" loading="lazy" /><b>Gideon</b><small>Judges 6–12</small></a>
+      <a class="tile" href="/story/samson/"><img src="/story/img/thumb_samson.webp" width="300" height="452" alt="" loading="lazy" /><b>Samson and the Last Judges</b><small>Judges 13–21</small></a>
+      <a class="tile" href="/story/ruth-and-samuel/"><img src="/story/img/thumb_ruth-and-samuel.webp" width="300" height="452" alt="" loading="lazy" /><b>Ruth and Samuel</b><small>Ruth 1–4; 1 Samuel 1–7</small></a>
+    </div>
+
+    <h3>Volume 3 &middot; The Kingdom</h3>
+    <p class="muted">Samuel and Kings</p>
+    <div class="shelf">
+      <a class="tile" href="/story/david-and-goliath/"><img src="/story/img/thumb_david-and-goliath.webp" width="300" height="452" alt="" loading="lazy" /><b>David and Goliath</b><small>1 Samuel 8–17</small></a>
+      <a class="tile" href="/story/david-on-the-run/"><img src="/story/img/thumb_david-on-the-run.webp" width="300" height="452" alt="" loading="lazy" /><b>David on the Run</b><small>1 Samuel 18–27</small></a>
+      <a class="tile" href="/story/david-becomes-king/"><img src="/story/img/thumb_david-becomes-king.webp" width="300" height="452" alt="" loading="lazy" /><b>David Becomes King</b><small>1 Samuel 28 – 2 Samuel 10</small></a>
+      <a class="tile" href="/story/david-bathsheba-absalom/"><img src="/story/img/thumb_david-bathsheba-absalom.webp" width="300" height="452" alt="" loading="lazy" /><b>David, Bathsheba and Absalom</b><small>2 Samuel 11–20</small></a>
+      <a class="tile" href="/story/from-david-to-solomon/"><img src="/story/img/thumb_from-david-to-solomon.webp" width="300" height="452" alt="" loading="lazy" /><b>From David to Solomon</b><small>2 Samuel 21 – 1 Kings 4; Psalms</small></a>
+      <a class="tile" href="/story/solomon-wisdom-and-temple/"><img src="/story/img/thumb_solomon-wisdom-and-temple.webp" width="300" height="452" alt="" loading="lazy" /><b>Solomon: Wisdom and the Temple</b><small>1 Kings 4–11; Proverbs; Song of Songs; Ecclesiastes</small></a>
+      <a class="tile" href="/story/the-kingdom-divides/"><img src="/story/img/thumb_the-kingdom-divides.webp" width="300" height="452" alt="" loading="lazy" /><b>The Kingdom Divides</b><small>1 Kings 11–16</small></a>
+      <a class="tile" href="/story/elijah/"><img src="/story/img/thumb_elijah.webp" width="300" height="452" alt="" loading="lazy" /><b>Elijah and Ahab</b><small>1 Kings 17 – 2 Kings 2</small></a>
+      <a class="tile" href="/story/elisha/"><img src="/story/img/thumb_elisha.webp" width="300" height="452" alt="" loading="lazy" /><b>Elisha</b><small>2 Kings 2–8</small></a>
+      <a class="tile" href="/story/jehu-and-the-fall-of-israel/"><img src="/story/img/thumb_jehu-and-the-fall-of-israel.webp" width="300" height="452" alt="" loading="lazy" /><b>Jehu and the Fall of Israel</b><small>2 Kings 8–17</small></a>
+      <a class="tile" href="/story/the-last-kings-of-judah/"><img src="/story/img/thumb_the-last-kings-of-judah.webp" width="300" height="452" alt="" loading="lazy" /><b>The Last Kings of Judah</b><small>2 Kings 15–25</small></a>
+    </div>
+
+    <h3>Volume 4 &middot; Exile and Return</h3>
+    <p class="muted">Daniel, Esther, Ezra, Nehemiah and the Prophets</p>
+    <div class="shelf">
+      <a class="tile" href="/story/daniel-in-babylon/"><img src="/story/img/thumb_daniel-in-babylon.webp" width="300" height="452" alt="" loading="lazy" /><b>Daniel in Babylon</b><small>Daniel 1–2</small></a>
+      <a class="tile" href="/story/the-king-humbled/"><img src="/story/img/thumb_the-king-humbled.webp" width="300" height="452" alt="" loading="lazy" /><b>The King Humbled and the Writing on the Wall</b><small>Daniel 4–5</small></a>
+      <a class="tile" href="/story/daniel-in-the-lions-den/"><img src="/story/img/thumb_daniel-in-the-lions-den.webp" width="300" height="452" alt="" loading="lazy" /><b>Daniel in the Lions&#x27; Den</b><small>Daniel 6–12</small><span class="pill free">Free in full</span></a>
+      <a class="tile" href="/story/return-from-exile/"><img src="/story/img/thumb_return-from-exile.webp" width="300" height="452" alt="" loading="lazy" /><b>Return from Exile</b><small>Ezra 1–10</small></a>
+      <a class="tile" href="/story/nehemiah/"><img src="/story/img/thumb_nehemiah.webp" width="300" height="452" alt="" loading="lazy" /><b>Nehemiah Rebuilds the Wall</b><small>Nehemiah 1–13</small></a>
+      <a class="tile" href="/story/esther/"><img src="/story/img/thumb_esther.webp" width="300" height="452" alt="" loading="lazy" /><b>Esther</b><small>Esther 1–9</small></a>
+      <a class="tile" href="/story/isaiah-and-jeremiah/"><img src="/story/img/thumb_isaiah-and-jeremiah.webp" width="300" height="452" alt="" loading="lazy" /><b>Isaiah and Jeremiah</b><small>Isaiah; Jeremiah; Lamentations</small></a>
+      <a class="tile" href="/story/ezekiel-and-hosea/"><img src="/story/img/thumb_ezekiel-and-hosea.webp" width="300" height="452" alt="" loading="lazy" /><b>Ezekiel and Hosea</b><small>Ezekiel; Hosea</small></a>
+      <a class="tile" href="/story/joel-amos-obadiah/"><img src="/story/img/thumb_joel-amos-obadiah.webp" width="300" height="452" alt="" loading="lazy" /><b>Joel, Amos and Obadiah</b><small>Joel; Amos; Obadiah</small></a>
+      <a class="tile" href="/story/jonah/"><img src="/story/img/thumb_jonah.webp" width="300" height="452" alt="" loading="lazy" /><b>Jonah</b><small>Jonah 1–4</small></a>
+      <a class="tile" href="/story/micah-to-haggai/"><img src="/story/img/thumb_micah-to-haggai.webp" width="300" height="452" alt="" loading="lazy" /><b>The Prophets: Micah to Haggai</b><small>Micah; Nahum; Habakkuk; Zephaniah; Haggai</small></a>
+      <a class="tile" href="/story/zechariah-and-malachi/"><img src="/story/img/thumb_zechariah-and-malachi.webp" width="300" height="452" alt="" loading="lazy" /><b>Zechariah, Malachi and the Silent Years</b><small>Zechariah; Malachi</small></a>
+    </div>
+
+    <h3>Volume 5 &middot; The Life of Jesus</h3>
+    <p class="muted">Matthew, Mark, Luke and John</p>
+    <div class="shelf">
+      <a class="tile" href="/story/the-birth-of-jesus/"><img src="/story/img/thumb_the-birth-of-jesus.webp" width="300" height="452" alt="" loading="lazy" /><b>The Birth of Jesus</b><small>Luke 1–2; Matthew 1</small></a>
+      <a class="tile" href="/story/the-childhood-of-jesus/"><img src="/story/img/thumb_the-childhood-of-jesus.webp" width="300" height="452" alt="" loading="lazy" /><b>The Childhood of Jesus</b><small>Luke 2; Matthew 2</small></a>
+      <a class="tile" href="/story/baptism-and-first-disciples/"><img src="/story/img/thumb_baptism-and-first-disciples.webp" width="300" height="452" alt="" loading="lazy" /><b>The Baptism and the First Disciples</b><small>Matthew 3–4; John 1–4</small></a>
+      <a class="tile" href="/story/ministry-in-galilee/"><img src="/story/img/thumb_ministry-in-galilee.webp" width="300" height="452" alt="" loading="lazy" /><b>Ministry in Galilee</b><small>Luke 4–6; Matthew 5–7</small></a>
+      <a class="tile" href="/story/miracles-in-galilee/"><img src="/story/img/thumb_miracles-in-galilee.webp" width="300" height="452" alt="" loading="lazy" /><b>Miracles in Galilee</b><small>Matthew 8–17; Mark 4–9</small></a>
+      <a class="tile" href="/story/teachings-on-the-way/"><img src="/story/img/thumb_teachings-on-the-way.webp" width="300" height="452" alt="" loading="lazy" /><b>Teachings on the Way</b><small>Luke 9–18; John 7–10</small></a>
+      <a class="tile" href="/story/lazarus/"><img src="/story/img/thumb_lazarus.webp" width="300" height="452" alt="" loading="lazy" /><b>Lazarus and the Road to Jerusalem</b><small>John 11–12; Matthew 19–20</small></a>
+      <a class="tile" href="/story/into-jerusalem/"><img src="/story/img/thumb_into-jerusalem.webp" width="300" height="452" alt="" loading="lazy" /><b>Into Jerusalem</b><small>Matthew 21–26; Mark 11–14</small></a>
+      <a class="tile" href="/story/the-last-supper/"><img src="/story/img/thumb_the-last-supper.webp" width="300" height="452" alt="" loading="lazy" /><b>The Last Supper and the Arrest</b><small>Matthew 26–27; John 13–18</small></a>
+      <a class="tile" href="/story/the-cross-and-the-empty-tomb/"><img src="/story/img/thumb_the-cross-and-the-empty-tomb.webp" width="300" height="452" alt="" loading="lazy" /><b>The Cross and the Empty Tomb</b><small>Matthew 27–28; Luke 23–24; John 19–21</small></a>
+    </div>
+
+    <h3>Volume 6 &middot; To the Ends of the Earth</h3>
+    <p class="muted">Acts to Revelation</p>
+    <div class="shelf">
+      <a class="tile" href="/story/the-church-begins/"><img src="/story/img/thumb_the-church-begins.webp" width="300" height="452" alt="" loading="lazy" /><b>The Church Begins</b><small>Acts 1–5</small></a>
+      <a class="tile" href="/story/stephen-philip-and-saul/"><img src="/story/img/thumb_stephen-philip-and-saul.webp" width="300" height="452" alt="" loading="lazy" /><b>Stephen, Philip and Saul</b><small>Acts 6–9</small></a>
+      <a class="tile" href="/story/peter-and-pauls-first-journey/"><img src="/story/img/thumb_peter-and-pauls-first-journey.webp" width="300" height="452" alt="" loading="lazy" /><b>Peter, Cornelius and Paul&#x27;s First Journey</b><small>Acts 9–15</small></a>
+      <a class="tile" href="/story/pauls-journeys/"><img src="/story/img/thumb_pauls-journeys.webp" width="300" height="452" alt="" loading="lazy" /><b>Paul&#x27;s Journeys</b><small>Acts 15–20</small></a>
+      <a class="tile" href="/story/paul-on-trial/"><img src="/story/img/thumb_paul-on-trial.webp" width="300" height="452" alt="" loading="lazy" /><b>Paul on Trial and the Voyage to Rome</b><small>Acts 21–28</small></a>
+      <a class="tile" href="/story/letters-romans-to-colossians/"><img src="/story/img/thumb_letters-romans-to-colossians.webp" width="300" height="452" alt="" loading="lazy" /><b>The Letters: Romans to Colossians</b><small>Romans – Colossians</small></a>
+      <a class="tile" href="/story/letters-thessalonians-to-hebrews/"><img src="/story/img/thumb_letters-thessalonians-to-hebrews.webp" width="300" height="452" alt="" loading="lazy" /><b>The Letters: Thessalonians to Hebrews</b><small>1 Thessalonians – Hebrews</small></a>
+      <a class="tile" href="/story/letters-james-to-jude/"><img src="/story/img/thumb_letters-james-to-jude.webp" width="300" height="452" alt="" loading="lazy" /><b>The Letters of James, Peter, John and Jude</b><small>James – Jude</small></a>
+      <a class="tile" href="/story/revelation-1-7/"><img src="/story/img/thumb_revelation-1-7.webp" width="300" height="452" alt="" loading="lazy" /><b>Revelation: The Throne Room</b><small>Revelation 1–7</small></a>
+      <a class="tile" href="/story/revelation-8-14/"><img src="/story/img/thumb_revelation-8-14.webp" width="300" height="452" alt="" loading="lazy" /><b>Revelation: Trumpets and the Dragon</b><small>Revelation 8–14</small></a>
+      <a class="tile" href="/story/revelation-15-22/"><img src="/story/img/thumb_revelation-15-22.webp" width="300" height="452" alt="" loading="lazy" /><b>Revelation: The New Jerusalem</b><small>Revelation 15–22</small></a>
+    </div>
+
+    <section class="card">
+      <h2>Read every story in the app</h2>
+      <p>The Saturated Life app has every story, start to finish, with the story films and narration. It's free on iPhone and iPad.</p>
+      <a class="btn btn-primary" data-store href="https://apps.apple.com/app/apple-store/id6499521385?pt=126285425&ct=st-index&mt=8">Download on the App Store</a>
+    </section>
+
+    <footer>
+      <p>&copy; <span id="yr">2026</span> Saturated Life &middot; <a href="/story/">All stories</a> &middot; <a href="/">thesaturatedlife.com</a> &middot; <a href="/privacy-policy">Privacy</a></p>
+    </footer>
+  </main>
+  <script>document.getElementById("yr").textContent = new Date().getFullYear();</script>
+</body>
+</html>
