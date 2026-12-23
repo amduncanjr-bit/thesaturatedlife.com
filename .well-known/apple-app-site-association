@@ -4,12 +4,16 @@
     "details": [
       {
         "appID": "5962W36VG2.com.anthony.visionos",
-        "paths": ["/song", "/song/*", "/playlist", "/playlist/*"],
+        "paths": ["/song", "/song/*", "/playlist", "/playlist/*", "/story", "/story/*", "/watch", "/watch/*"],
         "components": [
           { "/": "/song/*" },
           { "/": "/song" },
           { "/": "/playlist/*" },
-          { "/": "/playlist" }
+          { "/": "/playlist" },
+          { "/": "/story/*" },
+          { "/": "/story" },
+          { "/": "/watch/*" },
+          { "/": "/watch" }
         ]
       }
     ]
