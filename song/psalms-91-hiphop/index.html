@@ -72,7 +72,7 @@
     <div class="player">
       <button class="play" id="play" aria-label="Play"><svg id="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button>
       <div class="rail" id="rail"><i id="fill"></i></div>
-      <div class="time" id="time">2:41</div>
+      <div class="time" id="time">1:00</div>
     </div>
     <audio id="audio" preload="none" src="/audio/psalms-91-hiphop.mp3"></audio>
     <p class="lyric">“He that dwelleth in the secret place of the most High shall abide under the shadow of the Almighty”<small>Psalms 91 · King James Version · every lyric is the verse</small></p>
@@ -81,7 +81,7 @@
       <a class="arrow" href="saturatedlife://song?ref=Psalms+91&amp;genre=Hip-Hop&amp;audio=https%3A%2F%2Fthesaturatedlife.com%2Faudio%2Fpsalms-91-hiphop.mp3" aria-label="Open in the app">→</a>
     </div>
     <div class="store"><a href="https://apps.apple.com/app/id6499521385">Get the app — free</a></div>
-    <p class="note">Any chapter of the Bible, sung back to you word for word, in the style you love.</p>
+    <p class="note">One-minute preview. The whole song is in the app. Any chapter of the Bible, sung back to you word for word, in the style you love.</p>
     <p class="more"><a href="/">More from Saturated Life →</a></p>
   </main>
 
@@ -96,9 +96,11 @@
   play.addEventListener('click', function () { if (el.paused) { el.play(); } else { el.pause(); } });
   el.addEventListener('play', function () { setIcon(true); });
   el.addEventListener('pause', function () { setIcon(false); });
-  el.addEventListener('timeupdate', function () { if (el.duration) { fill.style.width = (el.currentTime / el.duration * 100) + '%'; time.textContent = fmt(el.duration - el.currentTime); } });
-  el.addEventListener('loadedmetadata', function () { time.textContent = fmt(el.duration); });
-  rail.addEventListener('click', function (ev) { var r = rail.getBoundingClientRect(); if (el.duration) el.currentTime = (ev.clientX - r.left) / r.width * el.duration; });
+  var CAP = 60;  // one-minute preview; the whole song is in the app
+  el.addEventListener('timeupdate', function () { if (el.currentTime >= CAP) { el.pause(); el.currentTime = 0; } });
+  el.addEventListener('timeupdate', function () { if (el.duration) { fill.style.width = (el.currentTime / Math.min(CAP, el.duration) * 100) + '%'; time.textContent = fmt(Math.min(CAP, el.duration) - el.currentTime); } });
+  el.addEventListener('loadedmetadata', function () { time.textContent = fmt(Math.min(CAP, el.duration)); });
+  rail.addEventListener('click', function (ev) { var r = rail.getBoundingClientRect(); if (el.duration) el.currentTime = (ev.clientX - r.left) / r.width * Math.min(CAP, el.duration); });
 })();
 </script>
 </body>
